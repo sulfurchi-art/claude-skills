@@ -9,6 +9,11 @@
       "name": "pixel-art",
       "source": "./plugins/pixel-art",
       "description": "用代码画像素画、做像素特效：角色、表情差分、图标、小动画，以及爆炸、烟雾、魔法、受击火花等特效。渲染后看图迭代；附零依赖工具 pixel.js。"
+    },
+    {
+      "name": "agent-code-verification",
+      "source": "./plugins/agent-code-verification",
+      "description": "让编码代理用证据验证自己的改动：验收标准、verify 技能、E2E/属性/差分测试、审查规则和提交门禁。总结自 Claude Code 团队的验证方法博客。"
     }
   ]
 }

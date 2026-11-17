@@ -1,11 +1,12 @@
 # sulfurchi-skills
 
-一个 Claude Code 技能合集。目前收录两个技能，都在插件 `pixel-art` 里：
+一个 Claude Code 技能合集。目前收录三个技能：`pixel-art` 插件里两个，`agent-code-verification` 插件里一个：
 
 | 技能 | 用途 |
 |---|---|
 | `pixel-art-by-code` | 用代码画像素画：角色、表情差分、图标、小动画 |
 | `pixel-fx-by-code` | 用代码做像素特效：爆炸、烟雾、魔法、受击火花 |
+| `agent-code-verification` | 让编码代理用证据验证自己的改动：验收标准、verify 技能、E2E/属性/差分测试和提交门禁。总结自 Claude Code 团队的验证方法博客 |
 
 ## pixel-art-by-code：用代码画像素画
 
@@ -73,13 +74,19 @@ claude plugin install pixel-art@sulfurchi-skills
 
 装好后两个技能都可用。需要时 Claude 会自动选用，也可以用 `/pixel-art:pixel-art-by-code` 或 `/pixel-art:pixel-fx-by-code` 手动调用。
 
+```bash
+claude plugin install agent-code-verification@sulfurchi-skills
+```
+
+装好后可用 `/agent-code-verification:agent-code-verification`。
+
 **方式二：直接复制技能文件夹**
 
 把 `plugins/pixel-art/skills/` 下需要的技能文件夹复制到下面任一位置：
 - `~/.claude/skills/`：个人使用，所有项目都生效；
 - `<项目>/.claude/skills/`：只在这个项目里生效。
 
-每个技能文件夹都自带一份 `pixel.js`，可以单独复制。
+每个技能文件夹都自带一份 `pixel.js`，可以单独复制。`agent-code-verification` 同样可以单独复制，路径是 `plugins/agent-code-verification/skills/agent-code-verification/`。
 
 **方式三：给其他 agent 使用（Codex 等）**
 
@@ -118,6 +125,10 @@ plugins/pixel-art/
     SKILL.md
     scripts/explosion.js  template.js  fx.js  pixel.js
     references/explosion-case.md  recipes.md  explosion-evolution.png
+plugins/agent-code-verification/
+  .claude-plugin/plugin.json           插件清单
+  skills/agent-code-verification/
+    SKILL.md
 assets/                                README 中的预览图
 ```
 

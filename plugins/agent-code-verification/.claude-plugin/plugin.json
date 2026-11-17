@@ -1,0 +1,9 @@
+{
+  "name": "agent-code-verification",
+  "description": "让 AI 编码代理用证据验证自己的改动。先定验收标准，再建 verify 技能，补上 E2E、属性测试和差分测试，并用审查规则和提交门禁把验证接到流程里。总结自 Claude Code 团队的验证方法博客。",
+  "version": "1.0.0",
+  "author": {
+    "name": "sulfurchi-art"
+  },
+  "keywords": ["verification", "testing", "e2e", "agent", "验证", "属性测试", "差分测试"]
+}
